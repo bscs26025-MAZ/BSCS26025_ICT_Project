@@ -1,0 +1,5 @@
+Tasks Concerning Account Makeup:
+Before the task of starting the notebook, most tasks asked to create accounts in pinecone for the db storage of embeddings, in cloudflare for model access and groq for similar purposes. I had successfully made all the accounts on the first go Alhumdullilah.
+
+Tasks regarding the work:
+I transfered the given notebook to drive then renamed it ofc, and I had alr seperately created API-keys file which I don't think was necessary for this lab but ig it's good for long term api key storage, after this I inserted the api keys where asked, made 3 vars regarding chunk size,overlap and index name so I wouldn't have to scroll back to change it in the next tries. I executed the notebook with task 8's (ig it was task 8) settings and was simultaneously recording the result in a docx file containing the desired table which was to record the next 2 tries, surprisingly I was right on the first try and then repeated the process on the next 2 and recorded the results in the docx  file respectively.
